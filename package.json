@@ -1,0 +1,16 @@
+{
+  "name": "cupang-war-3d",
+  "version": "2.0.0",
+  "description": "Cupang War 3D \u2014 Hyper-Realistic 3D Betta Auto-Battle Game",
+  "scripts": {
+    "cap:init": "npx cap add android && npx cap sync android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Cupang War 3D \u2014 Hyper-Realistic Betta Arena",
+  "short_name": "Cupang War 3D",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#050c17",
+  "theme_color": "#050c17",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
